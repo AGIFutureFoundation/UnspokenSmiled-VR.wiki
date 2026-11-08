@@ -13,7 +13,6 @@
 **UnspokenSmiles VR Training** is a browser-based VR training environment for the Unspoken Smiles program — a 3D dental clinic where learners practise dental assisting, hygiene, and school screening before ever touching a patient.
 
 The problem it answers: oral disease affects nearly half the world's population (3.58 billion people, as stated on the Unspoken Smiles homepage), and about 20% of children have at least one decayed tooth (a CDC figure, as cited on the Zero Cavity page). Unspoken Smiles Fellows work in Costa Rica and across the Americas, supporting prevention and school-based screening — but there is no safe way to repeat a screening sequence, a sterilisation chain, or an instrument transfer until it is consistent. This prototype tests whether a browser-based VR world can give Fellows that rehearsal space: structured sessions, immediate feedback, and a coach-readable record — before any clinical setting.
-
 ## What this is not
 
 | Claim | The truth |
@@ -220,8 +219,8 @@ Full links: [Help](HELP.md).
 
 - **[Help](HELP.md)** — every link: demo, repo, roadmap, research, pitch deck, and the external sources (DANB, CODA, CDC, ADA, Dental Board of CA, CCDCR, ULACIT), plus how to get help.
 - **[Troubleshooting](TROUBLESHOOTING.md)** — the self-fixing guide: run the checklist, ask Coach Mira, file a templated issue.
-- **[Pitch Deck](PITCH-DECK.md)** — the full 11-page pitch deck reproduced in Markdown, with the [pitch-deck.pdf](pitch-deck.pdf) attached.
-- **[Lessons Learned](LESSONS-LEARNED.md)** — what we learned building this in a day, and what we would do differently next time.
+- **[Pitch Deck](https://github.com/AGIFutureFoundation/UnspokenSmiled-VR/wiki/PITCH%E2%80%90DECK)** — the full 11-page pitch deck reproduced in Markdown, with the [pitch-deck.pdf](pitch-deck.pdf) attached.
+- **[Lessons Learned](https://github.com/AGIFutureFoundation/UnspokenSmiled-VR/wiki/LESSONS%E2%80%90LEARNED)** — what we learned building this in a day, and what we would do differently next time.
 
 ## Credits — inspiration only, no affiliation
 
