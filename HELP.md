@@ -11,7 +11,7 @@ Everything below is a link to something real. No URL here was guessed: each one 
 | README | On the repository home page — it carries the demo framing, the one working feature, the patterns used, and the limits |
 | Roadmap (PDF) | https://github.com/AGIFutureFoundation/UnspokenSmiled-VR/blob/main/docs/unspokensmiles-vr-roadmap.pdf |
 | Research notes (Firecrawl) | https://github.com/AGIFutureFoundation/UnspokenSmiled-VR/blob/main/docs/research-and-training-guides-2026-11-07.md |
-| Pitch deck (PDF, in this wiki) | [pitch-deck.pdf](pitch-deck.pdf) — also reproduced as [Pitch Deck](PITCH-DECK.md) |
+| Pitch deck (PDF, in this wiki) | [pitch-deck.pdf](pitch-deck.pdf) — also reproduced as [Pitch Deck](https://github.com/AGIFutureFoundation/UnspokenSmiled-VR/wiki/PITCH%E2%80%90DECK) |
 | Voiceover track (MP3, in this wiki) | [voiceover-120s.mp3](voiceover-120s.mp3) — narration for the 120-second walkthrough |
 | Report a problem | https://github.com/AGIFutureFoundation/UnspokenSmiled-VR/issues/new — see [Troubleshooting](TROUBLESHOOTING.md) for the template |
 
