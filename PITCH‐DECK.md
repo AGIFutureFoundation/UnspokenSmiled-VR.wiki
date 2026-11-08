@@ -130,7 +130,7 @@ This is the timed storyboard for the video to be recorded with CleanShot X. **No
 | Lovable | Companion route for related web surfaces. |
 | CleanShot X | Planned capture tool for the 120-second walkthrough video. |
 
-**Honesty note on VR:** judges on a Quest will see an honest capability check, not a promise the code does not keep. That wording was a deliberate fix made before submission — see [Lessons Learned](LESSONS-LEARNED.md).
+**Honesty note on VR:** judges on a Quest will see an honest capability check, not a promise the code does not keep. That wording was a deliberate fix made before submission — see [Lessons Learned](https://github.com/AGIFutureFoundation/UnspokenSmiled-VR/wiki/LESSONS%E2%80%90LEARNED).
 
 ---
 
@@ -201,7 +201,7 @@ This is the timed storyboard for the video to be recorded with CleanShot X. **No
 - **Set up connectors before building.** Accounts, emulators, and research tools should be connected and tested before the first line of scene code.
 - **Match the push route to the file size.** Small text files go fast via snapshot push; large single-file builds go via upload. Learning that mid-hackathon cost real time.
 
-The full reflection is on the [Lessons Learned](LESSONS-LEARNED.md) page.
+The full reflection is on the [Lessons Learned](https://github.com/AGIFutureFoundation/UnspokenSmiled-VR/wiki/LESSONS%E2%80%90LEARNED) page.
 
 ---
 
