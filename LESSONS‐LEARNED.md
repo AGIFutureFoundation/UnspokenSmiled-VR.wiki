@@ -79,4 +79,4 @@ This prototype exists because a hackathon gave a training idea a deadline. Whate
 
 ---
 
-*Related: the shorter version of this reflection is in the [Pitch Deck](PITCH-DECK.md) (Reflection section) and in the hackathon submission itself. The full build history — every commit, every fix, every source — is in the [repository](https://github.com/AGIFutureFoundation/UnspokenSmiled-VR) and the [roadmap](https://github.com/AGIFutureFoundation/UnspokenSmiled-VR/blob/main/docs/unspokensmiles-vr-roadmap.pdf).*
+*Related: the shorter version of this reflection is in the [Pitch Deck](https://github.com/AGIFutureFoundation/UnspokenSmiled-VR/wiki/PITCH%E2%80%90DECK) (Reflection section) and in the hackathon submission itself. The full build history — every commit, every fix, every source — is in the [repository](https://github.com/AGIFutureFoundation/UnspokenSmiled-VR) and the [roadmap](https://github.com/AGIFutureFoundation/UnspokenSmiled-VR/blob/main/docs/unspokensmiles-vr-roadmap.pdf).*
